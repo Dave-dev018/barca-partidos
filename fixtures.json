@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:06:50Z",
+ "updated": "2026-11-30T18:43:03Z",
  "matches": [
   {
    "id": "564642",
@@ -232,13 +232,23 @@
    "score": null
   },
   {
-   "id": "564793",
-   "utc": "2026-12-20T00:00:00Z",
+   "id": "cdr-dieciseisavos",
+   "utc": "2026-12-16T20:00:00Z",
    "tbc": true,
+   "home": false,
+   "rival": "Rival por sortear",
+   "comp": "Copa del Rey",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "564793",
+   "utc": "2026-12-19T20:00:00Z",
+   "tbc": false,
    "home": true,
    "rival": "Real Sociedad",
    "comp": "LaLiga",
-   "status": "SCHEDULED",
+   "status": "TIMED",
    "score": null
   },
   {
@@ -309,6 +319,16 @@
    "rival": "Valencia",
    "comp": "LaLiga",
    "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "sde-semifinal",
+   "utc": "2027-02-02T19:00:00Z",
+   "tbc": false,
+   "home": true,
+   "rival": "Atlético",
+   "comp": "Supercopa",
+   "status": "TIMED",
    "score": null
   },
   {
