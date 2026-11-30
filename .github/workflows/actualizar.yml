@@ -1,0 +1,34 @@
+name: Actualizar partidos
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # cada 6 horas (hora UTC)
+  workflow_dispatch:          # botón "Run workflow" para correrlo a mano
+  push:
+    paths:
+      - extra.json            # si editas extra.json, se regenera al momento
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Descargar partidos
+        run: python actualizar.py
+        env:
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fixtures.json
+          git diff --cached --quiet || (git commit -m "Actualizar partidos" && git push)
