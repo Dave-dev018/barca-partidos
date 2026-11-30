@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "cdr-dieciseisavos",
+    "utc": "2026-12-16T20:00:00Z",
+    "tbc": true,
+    "home": false,
+    "rival": "Rival por sortear",
+    "comp": "Copa del Rey",
+    "status": "SCHEDULED"
+  },
+  {
+    "id": "sde-semifinal",
+    "utc": "2027-02-02T19:00:00Z",
+    "tbc": false,
+    "home": true,
+    "rival": "Atlético",
+    "comp": "Supercopa",
+    "status": "TIMED"
+  }
+]
