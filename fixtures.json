@@ -1,0 +1,465 @@
+{
+ "updated": "2026-11-30T14:06:50Z",
+ "matches": [
+  {
+   "id": "564642",
+   "utc": "2026-08-23T19:30:00Z",
+   "tbc": false,
+   "home": false,
+   "rival": "Elche",
+   "comp": "LaLiga",
+   "status": "FINISHED",
+   "score": "0-5"
+  },
+  {
+   "id": "564630",
+   "utc": "2026-08-27T19:00:00Z",
+   "tbc": false,
+   "home": true,
+   "rival": "Athletic",
+   "comp": "LaLiga",
+   "status": "FINISHED",
+   "score": "2-0"
+  },
+  {
+   "id": "564650",
+   "utc": "2026-08-31T19:30:00Z",
+   "tbc": false,
+   "home": true,
+   "rival": "Rayo Vallecano",
+   "comp": "LaLiga",
+   "status": "FINISHED",
+   "score": "5-2"
+  },
+  {
+   "id": "564659",
+   "utc": "2026-09-06T14:15:00Z",
+   "tbc": false,
+   "home": false,
+   "rival": "Valencia",
+   "comp": "LaLiga",
+   "status": "FINISHED",
+   "score": "0-5"
+  },
+  {
+   "id": "575329",
+   "utc": "2026-09-09T16:45:00Z",
+   "tbc": false,
+   "home": true,
+   "rival": "Feyenoord",
+   "comp": "Champions",
+   "status": "FINISHED",
+   "score": "5-1"
+  },
+  {
+   "id": "564675",
+   "utc": "2026-09-13T14:15:00Z",
+   "tbc": false,
+   "home": false,
+   "rival": "Levante",
+   "comp": "LaLiga",
+   "status": "FINISHED",
+   "score": "2-4"
+  },
+  {
+   "id": "564687",
+   "utc": "2026-09-16T19:30:00Z",
+   "tbc": false,
+   "home": true,
+   "rival": "Santander",
+   "comp": "LaLiga",
+   "status": "FINISHED",
+   "score": "7-2"
+  },
+  {
+   "id": "564690",
+   "utc": "2026-09-19T19:00:00Z",
+   "tbc": false,
+   "home": false,
+   "rival": "Sevilla FC",
+   "comp": "LaLiga",
+   "status": "FINISHED",
+   "score": "1-3"
+  },
+  {
+   "id": "564700",
+   "utc": "2026-10-10T16:30:00Z",
+   "tbc": false,
+   "home": true,
+   "rival": "Getafe",
+   "comp": "LaLiga",
+   "status": "FINISHED",
+   "score": "3-0"
+  },
+  {
+   "id": "575344",
+   "utc": "2026-10-13T19:00:00Z",
+   "tbc": false,
+   "home": false,
+   "rival": "Galatasaray",
+   "comp": "Champions",
+   "status": "FINISHED",
+   "score": "1-4"
+  },
+  {
+   "id": "564713",
+   "utc": "2026-10-17T16:30:00Z",
+   "tbc": false,
+   "home": false,
+   "rival": "Real Betis",
+   "comp": "LaLiga",
+   "status": "FINISHED",
+   "score": "2-5"
+  },
+  {
+   "id": "575367",
+   "utc": "2026-10-20T19:00:00Z",
+   "tbc": false,
+   "home": false,
+   "rival": "PSG",
+   "comp": "Champions",
+   "status": "FINISHED",
+   "score": "4-2"
+  },
+  {
+   "id": "564723",
+   "utc": "2026-10-25T20:00:00Z",
+   "tbc": false,
+   "home": true,
+   "rival": "Real Madrid",
+   "comp": "LaLiga",
+   "status": "FINISHED",
+   "score": "1-2"
+  },
+  {
+   "id": "564732",
+   "utc": "2026-10-31T20:00:00Z",
+   "tbc": false,
+   "home": true,
+   "rival": "Alavés",
+   "comp": "LaLiga",
+   "status": "FINISHED",
+   "score": "6-1"
+  },
+  {
+   "id": "575380",
+   "utc": "2026-11-03T20:00:00Z",
+   "tbc": false,
+   "home": true,
+   "rival": "Aston Villa",
+   "comp": "Champions",
+   "status": "FINISHED",
+   "score": "3-0"
+  },
+  {
+   "id": "564746",
+   "utc": "2026-11-08T20:00:00Z",
+   "tbc": false,
+   "home": false,
+   "rival": "Atleti",
+   "comp": "LaLiga",
+   "status": "FINISHED",
+   "score": "1-2"
+  },
+  {
+   "id": "564749",
+   "utc": "2026-11-22T13:00:00Z",
+   "tbc": false,
+   "home": true,
+   "rival": "Villarreal",
+   "comp": "LaLiga",
+   "status": "FINISHED",
+   "score": "3-2"
+  },
+  {
+   "id": "575404",
+   "utc": "2026-11-25T17:45:00Z",
+   "tbc": false,
+   "home": false,
+   "rival": "Sabah FK",
+   "comp": "Champions",
+   "status": "FINISHED",
+   "score": "1-4"
+  },
+  {
+   "id": "564766",
+   "utc": "2026-11-29T15:15:00Z",
+   "tbc": false,
+   "home": false,
+   "rival": "Deportivo",
+   "comp": "LaLiga",
+   "status": "FINISHED",
+   "score": "1-5"
+  },
+  {
+   "id": "564857",
+   "utc": "2026-12-02T20:30:00Z",
+   "tbc": false,
+   "home": true,
+   "rival": "Atleti",
+   "comp": "LaLiga",
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": "564773",
+   "utc": "2026-12-05T20:00:00Z",
+   "tbc": false,
+   "home": true,
+   "rival": "Celta",
+   "comp": "LaLiga",
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": "575415",
+   "utc": "2026-12-08T20:00:00Z",
+   "tbc": false,
+   "home": true,
+   "rival": "Man City",
+   "comp": "Champions",
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": "564779",
+   "utc": "2026-12-12T17:30:00Z",
+   "tbc": false,
+   "home": false,
+   "rival": "Málaga",
+   "comp": "LaLiga",
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": "564793",
+   "utc": "2026-12-20T00:00:00Z",
+   "tbc": true,
+   "home": true,
+   "rival": "Real Sociedad",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "564805",
+   "utc": "2027-01-03T00:00:00Z",
+   "tbc": true,
+   "home": false,
+   "rival": "Espanyol",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "564811",
+   "utc": "2027-01-10T00:00:00Z",
+   "tbc": true,
+   "home": false,
+   "rival": "Osasuna",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "564819",
+   "utc": "2027-01-17T00:00:00Z",
+   "tbc": true,
+   "home": true,
+   "rival": "Elche",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "575288",
+   "utc": "2027-01-20T20:00:00Z",
+   "tbc": false,
+   "home": false,
+   "rival": "Sporting CP",
+   "comp": "Champions",
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": "564832",
+   "utc": "2027-01-24T00:00:00Z",
+   "tbc": true,
+   "home": false,
+   "rival": "Alavés",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "575289",
+   "utc": "2027-01-27T20:00:00Z",
+   "tbc": false,
+   "home": true,
+   "rival": "Como 1907",
+   "comp": "Champions",
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": "564844",
+   "utc": "2027-01-31T00:00:00Z",
+   "tbc": true,
+   "home": true,
+   "rival": "Valencia",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "564861",
+   "utc": "2027-02-14T00:00:00Z",
+   "tbc": true,
+   "home": false,
+   "rival": "Villarreal",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "564871",
+   "utc": "2027-02-21T00:00:00Z",
+   "tbc": true,
+   "home": true,
+   "rival": "Levante",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "564884",
+   "utc": "2027-02-28T00:00:00Z",
+   "tbc": true,
+   "home": false,
+   "rival": "Athletic",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "564888",
+   "utc": "2027-03-07T00:00:00Z",
+   "tbc": true,
+   "home": true,
+   "rival": "Real Betis",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "564906",
+   "utc": "2027-03-14T00:00:00Z",
+   "tbc": true,
+   "home": true,
+   "rival": "Deportivo",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "564912",
+   "utc": "2027-03-21T00:00:00Z",
+   "tbc": true,
+   "home": false,
+   "rival": "Rayo Vallecano",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "564919",
+   "utc": "2027-04-04T00:00:00Z",
+   "tbc": true,
+   "home": true,
+   "rival": "Sevilla FC",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "564935",
+   "utc": "2027-04-11T00:00:00Z",
+   "tbc": true,
+   "home": false,
+   "rival": "Santander",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "564939",
+   "utc": "2027-04-18T00:00:00Z",
+   "tbc": true,
+   "home": true,
+   "rival": "Espanyol",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "564950",
+   "utc": "2027-04-21T00:00:00Z",
+   "tbc": true,
+   "home": false,
+   "rival": "Celta",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "564961",
+   "utc": "2027-05-02T00:00:00Z",
+   "tbc": true,
+   "home": true,
+   "rival": "Osasuna",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "564975",
+   "utc": "2027-05-09T00:00:00Z",
+   "tbc": true,
+   "home": false,
+   "rival": "Real Madrid",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "564980",
+   "utc": "2027-05-16T00:00:00Z",
+   "tbc": true,
+   "home": false,
+   "rival": "Real Sociedad",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "564989",
+   "utc": "2027-05-23T00:00:00Z",
+   "tbc": true,
+   "home": true,
+   "rival": "Málaga",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  },
+  {
+   "id": "565006",
+   "utc": "2027-05-30T00:00:00Z",
+   "tbc": true,
+   "home": false,
+   "rival": "Getafe",
+   "comp": "LaLiga",
+   "status": "SCHEDULED",
+   "score": null
+  }
+ ]
+}
