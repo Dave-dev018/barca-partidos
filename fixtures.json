@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:43:03Z",
+ "updated": "2026-12-03T02:51:14Z",
  "matches": [
   {
    "id": "564642",
@@ -198,8 +198,8 @@
    "home": true,
    "rival": "Atleti",
    "comp": "LaLiga",
-   "status": "TIMED",
-   "score": null
+   "status": "FINISHED",
+   "score": "2-1"
   },
   {
    "id": "564773",
