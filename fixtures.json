@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:51:14Z",
+ "updated": "2026-12-06T01:36:16Z",
  "matches": [
   {
    "id": "564642",
@@ -208,8 +208,8 @@
    "home": true,
    "rival": "Celta",
    "comp": "LaLiga",
-   "status": "TIMED",
-   "score": null
+   "status": "FINISHED",
+   "score": "4-1"
   },
   {
    "id": "575415",
@@ -253,12 +253,12 @@
   },
   {
    "id": "564805",
-   "utc": "2027-01-03T00:00:00Z",
-   "tbc": true,
+   "utc": "2027-01-02T20:00:00Z",
+   "tbc": false,
    "home": false,
    "rival": "Espanyol",
    "comp": "LaLiga",
-   "status": "SCHEDULED",
+   "status": "TIMED",
    "score": null
   },
   {
