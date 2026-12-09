@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:36:16Z",
+ "updated": "2026-12-09T01:42:29Z",
  "matches": [
   {
    "id": "564642",
@@ -218,8 +218,8 @@
    "home": true,
    "rival": "Man City",
    "comp": "Champions",
-   "status": "TIMED",
-   "score": null
+   "status": "FINISHED",
+   "score": "2-1"
   },
   {
    "id": "564779",
