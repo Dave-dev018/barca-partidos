@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:42:29Z",
+ "updated": "2026-12-12T18:56:01Z",
  "matches": [
   {
    "id": "564642",
@@ -228,17 +228,17 @@
    "home": false,
    "rival": "Málaga",
    "comp": "LaLiga",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "score": null
   },
   {
    "id": "cdr-dieciseisavos",
-   "utc": "2026-12-16T20:00:00Z",
-   "tbc": true,
+   "utc": "2026-12-15T20:00:00Z",
+   "tbc": false,
    "home": false,
-   "rival": "Rival por sortear",
+   "rival": "Zaragoza",
    "comp": "Copa del Rey",
-   "status": "SCHEDULED",
+   "status": "TIMED",
    "score": null
   },
   {
