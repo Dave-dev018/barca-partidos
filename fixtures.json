@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:56:01Z",
+ "updated": "2026-12-12T19:35:51Z",
  "matches": [
   {
    "id": "564642",
@@ -228,8 +228,8 @@
    "home": false,
    "rival": "Málaga",
    "comp": "LaLiga",
-   "status": "IN_PLAY",
-   "score": null
+   "status": "FINISHED",
+   "score": "0-6"
   },
   {
    "id": "cdr-dieciseisavos",
