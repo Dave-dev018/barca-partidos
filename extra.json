@@ -1,12 +1,12 @@
 [
   {
     "id": "cdr-dieciseisavos",
-    "utc": "2026-12-16T20:00:00Z",
-    "tbc": true,
+    "utc": "2026-12-15T20:00:00Z",
+    "tbc": false,
     "home": false,
-    "rival": "Rival por sortear",
+    "rival": "Zaragoza",
     "comp": "Copa del Rey",
-    "status": "SCHEDULED"
+    "status": "TIMED"
   },
   {
     "id": "sde-semifinal",
