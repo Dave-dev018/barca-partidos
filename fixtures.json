@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:01:20Z",
+ "updated": "2026-12-20T01:18:08Z",
  "matches": [
   {
    "id": "564642",
@@ -248,8 +248,8 @@
    "home": true,
    "rival": "Real Sociedad",
    "comp": "LaLiga",
-   "status": "TIMED",
-   "score": null
+   "status": "FINISHED",
+   "score": "3-0"
   },
   {
    "id": "564805",
